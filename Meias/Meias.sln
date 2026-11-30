@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Meias", "Meias.vcxproj", "{AAF39168-F24F-4086-904E-3E5C1DE6F319}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AAF39168-F24F-4086-904E-3E5C1DE6F319}.Debug|x64.ActiveCfg = Debug|x64
+		{AAF39168-F24F-4086-904E-3E5C1DE6F319}.Debug|x64.Build.0 = Debug|x64
+		{AAF39168-F24F-4086-904E-3E5C1DE6F319}.Debug|x86.ActiveCfg = Debug|Win32
+		{AAF39168-F24F-4086-904E-3E5C1DE6F319}.Debug|x86.Build.0 = Debug|Win32
+		{AAF39168-F24F-4086-904E-3E5C1DE6F319}.Release|x64.ActiveCfg = Release|x64
+		{AAF39168-F24F-4086-904E-3E5C1DE6F319}.Release|x64.Build.0 = Release|x64
+		{AAF39168-F24F-4086-904E-3E5C1DE6F319}.Release|x86.ActiveCfg = Release|Win32
+		{AAF39168-F24F-4086-904E-3E5C1DE6F319}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2E246E2A-3329-4DB6-92FB-4198C6768F11}
+	EndGlobalSection
+EndGlobal
