@@ -1,2 +1,16 @@
 ﻿  FileName.c
-  Project6.vcxproj -> C:\Users\aluno\Documents\Gilherme\Project6\x64\Debug\Project6.exe
+C:\Users\Aluno\Downloads\Project6\FileName.c(8,10): warning C4473: 'scanf_s' : não há argumentos suficientes transmitidos para a cadeia de caracteres de formato
+      C:\Users\Aluno\Downloads\Project6\FileName.c(8,10):
+      espaços reservados e seus parâmetros esperam 2 argumentos variadic, mas 1 foram fornecidos
+      C:\Users\Aluno\Downloads\Project6\FileName.c(8,10):
+      o argumento variadic 2 ausente é requerido pela cadeia de formato '%c'
+      C:\Users\Aluno\Downloads\Project6\FileName.c(8,10):
+      esse argumento é usado como um tamanho do buffer
+  
+C:\Users\Aluno\Downloads\Project6\FileName.c(13,18): warning C4244: '=': conversão de 'int' para 'float', possível perda de dados
+C:\Users\Aluno\Downloads\Project6\FileName.c(14,23): warning C4244: '=': conversão de 'int' para 'float', possível perda de dados
+C:\Users\Aluno\Downloads\Project6\FileName.c(24,15): warning C4244: '=': conversão de 'int' para 'float', possível perda de dados
+C:\Users\Aluno\Downloads\Project6\FileName.c(25,36): warning C4244: '=': conversão de 'int' para 'float', possível perda de dados
+C:\Users\Aluno\Downloads\Project6\FileName.c(40,26): warning C4244: '=': conversão de 'int' para 'float', possível perda de dados
+C:\Users\Aluno\Downloads\Project6\FileName.c(41,33): warning C4244: '=': conversão de 'int' para 'float', possível perda de dados
+  Project6.vcxproj -> C:\Users\Aluno\Downloads\Project6\x64\Debug\Project6.exe
