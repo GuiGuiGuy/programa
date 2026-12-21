@@ -1,32 +1,20 @@
-#include <stdio.h>
-#include <locale.h>
+#include<stdio.h>
 int main(void)
 {
-	setlocale(LC_ALL, "");
-	float tempi, tempf;
-	printf("Diz a temperatura inicial: ");
-	scanf_s("%f", &tempi);
-	printf("Diz a temperatura final: ");
-	scanf_s("%f", &tempf);
-	if (tempi < 35.5 && tempf < 35.5)
+	int tem[12],total=0,i;
+	float media;
+	for (i = 0; i < 12; i++)
 	{
-		printf("És anfíbio ");
+		printf("Diz a tempuratura do %d mes:\n", i + 1);
+		scanf_s("%d", &tem[i]);
+		total = total + tem[i];
 	}
-	else if ((tempi > 35.5 && tempi < 37) && (tempf > 35.5 && tempf < 37))
+	media = total / i;
+	for (i = 0; i < 12; i++)
 	{
-		printf("Temperatura Normal\n");
-	}
-	if (tempi > tempf)
-	{
-		printf("Temperatura Baixou\n");
-	}
-	else if (tempi < tempf)
-	{
-		printf("Temeperatura Aumentou\n");
-	}
-	else
-	{
-		printf("Temperatura manteve\n");
+		if (tem[i] > media)
+		{
+			printf("A temperatura do %d esta acima da media anual\n", i + 1);
+		}
 	}
 }
-
